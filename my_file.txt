@@ -1,0 +1,3 @@
+This is named as my_file.txt
+
+This is another file I created and I am going to append this file content to another file
